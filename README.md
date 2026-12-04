@@ -135,11 +135,6 @@ a versão online.
 
 ## Design e experiência do usuário
 
-A interface foi desenvolvida com uma abordagem minimalista,
-inspirada em princípios de design presentes nos produtos
-da Apple, como simplicidade, clareza, consistência
-e atenção aos detalhes.
-
 A identidade visual utiliza tons neutros e verde-menta,
 remetendo à tecnologia, segurança e monitoramento.
 
