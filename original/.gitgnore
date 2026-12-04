@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Credenciais e chaves de API
+.env
+.env.*
+!.env.example
+
+# Arquivos do macOS
+.DS_Store
+
+# Registros do sistema
+acessos.txt
+arquivos.txt
+relatorio.txt
+maquinas_bloqueadas.txt
