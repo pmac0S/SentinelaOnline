@@ -48,6 +48,7 @@ Instalação: pip install groq
 """
 
 import os
+from limites_ia import reservar
 from relatorio import *
 
 try:
@@ -168,9 +169,9 @@ def criar_cliente():
         return None
 
     try:
-        return Groq(api_key=GROQ_API_KEY)
+        return Groq(api_key=GROQ_API_KEY, max_retries=0, timeout=30.0)
     except Exception as erro:
-        print(f"\n[Agente] Erro ao inicializar o cliente: {erro}")
+        print("\n[Agente] Não foi possível inicializar o cliente.")
         return None
 
 
@@ -188,7 +189,7 @@ def explicar_erro(erro):
     elif "connection" in texto or "timeout" in texto:
         print("\n[Agente] Sem conexão com o serviço. Verifique a internet.")
     else:
-        print(f"\n[Agente] Erro ao consultar a API: {erro}")
+        print("\n[Agente] Erro ao consultar a API.")
 
 
 # ============================================================================
@@ -248,6 +249,14 @@ def falar_com_agente_texto(conteudo, pergunta, nome_sistema="Sistema", streaming
 
     cliente = criar_cliente()
     if cliente is None:
+        return None
+
+    if len(pergunta) > 1000:
+        print("Pergunta acima de 1.000 caracteres.")
+        return None
+    aviso = reservar()
+    if aviso:
+        print(aviso)
         return None
 
     prompt = montar_prompt(conteudo, pergunta.strip(), nome_sistema)
