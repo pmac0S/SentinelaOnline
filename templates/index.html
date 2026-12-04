@@ -1,1 +1,26 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SentinelaLog | Web</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/script.js"></script></head><body><main><header><span class="mark">◈</span><div><h1>SentinelaLog</h1><p>Monitoramento de acessos · Python original</p></div></header><section><div class="bar"><strong>Ambiente interativo</strong><button id="start">Nova sessão</button></div><pre id="output" aria-live="polite">Inicie uma sessão para utilizar o sistema.</pre><form id="form"><label for="entry">Resposta ao sistema</label><div class="inputrow"><input id="entry" autocomplete="off" disabled><button id="send" disabled>Enviar</button></div></form><p id="status" role="status"></p></section><footer>Demonstração acadêmica · Utilize dados fictícios. Cada nova sessão começa sem registros.</footer></main></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0e11">
+<title>SentinelaLog | Web</title>
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=3">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/script.js"></script>
+<script defer src="/static/interface.js"></script>
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="mark" aria-hidden="true">◈</span><span>SentinelaLog</span></div><div class="header-actions"><span class="edition">DEMONSTRAÇÃO WEB</span><button class="icon-button" id="theme-toggle" type="button" aria-label="Ativar modo claro">☀</button></div></header>
+<div class="intro"><p class="eyebrow">SEGURANÇA · MONITORAMENTO</p><h1>Controle de acessos.</h1><p>Explore o sistema original em Python, diretamente no navegador.</p></div>
+<section id="terminal" aria-label="Ambiente interativo">
+<div class="bar"><div class="window"><strong>Terminal</strong></div><div class="terminal-actions"><button class="icon-button" id="expand" type="button" aria-label="Expandir terminal">⛶</button><button id="start" type="button">Nova sessão <span aria-hidden="true">↗</span></button></div></div>
+<pre id="output" aria-live="polite" tabindex="0">Inicie uma sessão para utilizar o sistema.</pre>
+<form id="form"><label for="entry">Resposta ao sistema</label><div class="inputrow"><input id="entry" autocomplete="off" maxlength="1000" placeholder="Digite sua resposta…" disabled><button id="send" disabled>Enviar <span aria-hidden="true">↑</span></button></div></form>
+<div class="statusbar"><p id="status" role="status">Aguardando sessão</p><span>Python · Flask · Groq</span></div>
+</section>
+<footer>Demonstração acadêmica. Utilize apenas dados fictícios. Cada nova sessão começa sem registros.</footer>
+</main>
+</body>
+</html>
